@@ -19,5 +19,6 @@ public final class AlchemyRealityFracture extends ExpansionSet {
         this.hasBasicLands = false;
 
         cards.add(new SetCardInfo("Rootha, Ardent Artisan", 27, Rarity.UNCOMMON, mage.cards.r.RoothaArdentArtisan.class));
+        cards.add(new SetCardInfo("Salvaged Imitations", 28, Rarity.RARE, mage.cards.s.SalvagedImitations.class));
     }
 }
